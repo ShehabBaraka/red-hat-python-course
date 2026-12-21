@@ -9,3 +9,4 @@ if digits_part.isdigit():
     print("Valid integer.")
 else:
     print("Error: Input is NOT an integer.")
+    
